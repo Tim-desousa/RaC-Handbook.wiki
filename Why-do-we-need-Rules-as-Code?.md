@@ -1,1 +1,1 @@
-This page is a stub.
+This page needs to set out the vision for Rules as Code.
